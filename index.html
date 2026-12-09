@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buzz Google Photos</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem;
+         font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .sub { color: #666; margin-top: 0; }
+  code { background: rgba(127,127,127,.15); padding: .1em .35em; border-radius: 3px; }
+  footer { margin-top: 3rem; font-size: .9rem; color: #666; }
+</style>
+</head>
+<body>
+<h1>Buzz Google Photos</h1>
+<p class="sub">A private, single-user tool that uploads the operator's own photos
+and videos into albums in the operator's own Google Photos library.</p>
+
+<p><strong>Buzz Google Photos</strong> is the OAuth client used by
+<a href="https://rclone.org/googlephotos/">rclone</a> on the operator's own
+machines. When the operator asks for it — for example to put the photos from a
+family trip into one shared album — the files are uploaded from the operator's
+machine into a new album created by the application.</p>
+
+<p>It is not a product and has no users other than its author. There is no
+sign-up, no hosted service and nobody else's account is ever touched. This page
+exists because Google requires an application using the Photos Library API to
+publish a home page and a privacy policy.</p>
+
+<h2>What it does</h2>
+<ol>
+  <li>Creates albums in the operator's own Google Photos library.</li>
+  <li>Uploads photos and videos the operator chose into those albums.</li>
+  <li>Lists the albums and media items the application itself created, so that
+      an interrupted upload can be resumed without duplicates.</li>
+</ol>
+
+<p>Everything runs on the operator's own machines, started by hand on the
+operator's instruction. It is not a web service and accepts no inbound
+connections.</p>
+
+<footer>
+  <p><a href="/privacy.html">Privacy policy</a></p>
+  <p>Contact: jpolcar@gmail.com</p>
+</footer>
+</body>
+</html>
